@@ -1,4 +1,5 @@
-from scr.fizz_buzz import fizz_buzz
+from src.fizz_buzz import fizz_buzz
+
 
 def test():
     fizz_buzz()
